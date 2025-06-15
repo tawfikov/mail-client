@@ -1,0 +1,51 @@
+body {
+    background-color: #c7e0f5;
+}
+
+textarea {
+    min-height: 400px;
+}
+
+.email_div {
+    border: 1px solid #14141443;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    position: relative;
+    padding-right: 50px;
+    
+}
+
+#email-view {
+    border: 1px solid #14141443;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: #f0fafd;
+}
+
+.arch-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%); 
+    background-color: #4aaeae;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+#reply-btn  {
+    background-color: #4aaeae;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transform: translateY(100%); 
+
+}
